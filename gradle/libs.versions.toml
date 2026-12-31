@@ -1,0 +1,67 @@
+# gradle/libs.versions.toml
+[versions]
+agp = "9.5.3"
+kotlin = "2.2.21"
+ksp = "2.3.16"
+hilt = "2.61"
+billing = "9.2.1"
+androidxCore = "1.16.0"
+coroutines = "1.11.0"
+kotest = "5.9.1"
+work = "2.12.0"
+androidxHilt = "1.4.0"
+lifecycle = "2.11.1"
+datastore = "1.3.0"
+serialization = "1.9.0"
+firebaseBom = "35.3.0"
+androidxTestCore = "1.7.0"
+androidxTestJunit = "1.3.0"
+androidxTestRunner = "1.7.0"
+orgJson = "20261213"
+desugar = "2.1.5"
+
+[libraries]
+billing = { module = "com.android.billingclient:billing", version.ref = "billing" }
+billing-ktx = { module = "com.android.billingclient:billing-ktx", version.ref = "billing" }
+androidx-core = { module = "androidx.core:core-ktx", version.ref = "androidxCore" }
+coroutines-android.module = "org.jetbrains.kotlinx:kotlinx-coroutines-android"
+coroutines-android.version.ref = "coroutines"
+coroutines-test.module = "org.jetbrains.kotlinx:kotlinx-coroutines-test"
+coroutines-test.version.ref = "coroutines"
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "hilt" }
+kotest-runner = { module = "io.kotest:kotest-runner-junit5", version.ref = "kotest" }
+kotest-assertions = { module = "io.kotest:kotest-assertions-core", version.ref = "kotest" }
+kotest-property = { module = "io.kotest:kotest-property", version.ref = "kotest" }
+coroutines-core.module = "org.jetbrains.kotlinx:kotlinx-coroutines-core"
+coroutines-core.version.ref = "coroutines"
+serialization-json.module = "org.jetbrains.kotlinx:kotlinx-serialization-json"
+serialization-json.version.ref = "serialization"
+work-runtime = { module = "androidx.work:work-runtime", version.ref = "work" }
+work-testing = { module = "androidx.work:work-testing", version.ref = "work" }
+androidx-hilt-work = { module = "androidx.hilt:hilt-work", version.ref = "androidxHilt" }
+androidx-hilt-compiler.module = "androidx.hilt:hilt-compiler"
+androidx-hilt-compiler.version.ref = "androidxHilt"
+lifecycle-process.module = "androidx.lifecycle:lifecycle-process"
+lifecycle-process.version.ref = "lifecycle"
+datastore = { module = "androidx.datastore:datastore", version.ref = "datastore" }
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
+firebase-messaging = { module = "com.google.firebase:firebase-messaging" }
+androidx-test-core = { module = "androidx.test:core", version.ref = "androidxTestCore" }
+androidx-test-junit.module = "androidx.test.ext:junit"
+androidx-test-junit.version.ref = "androidxTestJunit"
+androidx-test-runner.module = "androidx.test:runner"
+androidx-test-runner.version.ref = "androidxTestRunner"
+orgjson = { module = "org.json:json", version.ref = "orgJson" }
+# java.time on Android 7 (API 24 and 25)
+desugar = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugar" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+kotlin-serialization.id = "org.jetbrains.kotlin.plugin.serialization"
+kotlin-serialization.version.ref = "kotlin"
