@@ -1,6 +1,6 @@
 # Trailmark billing client
 
-The Android side of the billing code in *Android App Monetization Unblocked* by Sivavishnu R.: Chapters 1 to 5, and the test tools from Chapter 6. The book prints the parts that carry the ideas and marks the rest "Not shown". Here nothing is left out.
+The Android side of the billing code in *Android App Monetization Unblocked* by Sivavishnu R.: Chapters 1 to 5, and the test tools from Chapter 6. The book prints the parts that carry the ideas. Here nothing is left out.
 
 > The device asks, the server decides, Play is the ledger.
 
